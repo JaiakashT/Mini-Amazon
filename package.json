@@ -1,0 +1,22 @@
+{
+  "name": "mini-amazon-fullstack",
+  "version": "1.0.0",
+  "description": "Full-stack Mini Amazon e-commerce app built with Node.js, Express, MySQL, and Vanilla JS, ready for Vercel deployment.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node db/seed.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.0"
+  }
+}
