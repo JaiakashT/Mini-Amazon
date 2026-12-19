@@ -2,6 +2,9 @@
 
 A full-stack e-commerce web application built with **Node.js, Express, MySQL (TiDB Cloud compatible), and Vanilla HTML/CSS/JavaScript**, structured for zero-config deployment on **Vercel** (serverless functions + static hosting).
 
+## Link:
+jaiakasht-mini-amazon-mh0lz4xye-jaiakashts-projects.vercel.app
+
 ## Features
 
 - **Product Catalog**: Search (`?q=`), category filter (`?category=`), and product detail modal backed by MySQL.
